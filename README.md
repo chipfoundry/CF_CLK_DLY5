@@ -29,7 +29,7 @@ Well taps `vpb` / `vnb` are tied inside the wrap.
 
 ```bash
 pip install cf-ipm
-ipm install CF_CLK_DLY5 --version 0.2.3
+ipm install CF_CLK_DLY5 --version 0.2.4
 ```
 
 Use `hdl/gl/CF_CLK_DLY5.v` as the customer blackbox, `layout/lef/CF_CLK_DLY5.lef`
@@ -123,7 +123,7 @@ integration. ChipFoundry substitutes protected full layout at tapeout.
 0.2.1 adds core `cmm1`/`cmm2` waffleDrop so fillgen does not overwrite
 analog. LI fill-block remains `li1.blockage` 67/10.
 0.2.2 publishes that wrap.
-0.2.3 adds wafflefill in the leaf GDS so pre-merge density passes, and adds the met3 waffleDrop cover. WaffleDrop still keeps chip fill out of the block.
+0.2.4 adds wafflefill in the leaf GDS so pre-merge density passes, and adds the met3 waffleDrop cover. WaffleDrop still keeps chip fill out of the block.
 The chipIgnite delivery of this package is not marked shuttle-proven until
 a run returns.
 
